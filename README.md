@@ -1,6 +1,6 @@
 # The Puzzle Nook
 
-A cozy browser jigsaw puzzle: watercolour artwork, gentle interactions, no timers.
+A cozy browser jigsaw puzzle: watercolour artwork, gentle interactions, no stress.
 
 ## Features
 - A growing library of illustrated puzzles, organised by category
@@ -45,13 +45,10 @@ Each HTML page loads the same three shared files and picks its view from `data-p
 ## Puzzle Together
 Coming soon. Private rooms where friends solve the same puzzle. The room server lives in `backend/`.
 
-## Deploying
-The site is static. Import the repository into any static host with no build command, using the repository root as the publish folder.
-
 ## Saving
 Progress is stored in the browser's `localStorage` under the key `nook`. It does not sync across browsers or devices.
 
 ## Adding a puzzle
 1. Add the image to `art.js` under a new ID (letters and numbers only, no hyphens).
 2. Add `['id','Title','Category']` to the list `P` at the top of `nook.js`.
-3. Record it in `ARTCREDITS.md`.
+3. Record illustrations in `ART_CREDITS.md`.
